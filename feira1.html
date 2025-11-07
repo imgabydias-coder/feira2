@@ -1,0 +1,571 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <base target="_self">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feira dos Vikings - Descubra o Mundo Nórdico</title>
+    <meta name="description" content="Explore o fascinante mundo dos Vikings: navegações, guerras, conquistas e legado cultural">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=MedievalSharp&family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        'viking-brown': '#8B4513',
+                        'viking-blue': '#1E3A8A',
+                        'viking-gold': '#D4AF37',
+                        'viking-dark': '#2D3748',
+                        'viking-light': '#E5E7EB'
+                    },
+                    fontFamily: {
+                        'medieval': ['MedievalSharp', 'cursive'],
+                        'sans': ['Roboto', 'sans-serif']
+                    },
+                    animation: {
+                        'float': 'float 6s ease-in-out infinite',
+                        'pulse-slow': 'pulse 3s ease-in-out infinite'
+                    },
+                    keyframes: {
+                        float: {
+                            '0%, 100%': { transform: 'translateY(0px)' },
+                            '50%': { transform: 'translateY(-10px)' }
+                        }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .hero-pattern {
+            background-image: url('https://picsum.photos/1200/800?random=1');
+            background-size: cover;
+            background-position: center;
+            background-blend-mode: overlay;
+        }
+        .nav-item:hover {
+            transform: translateY(-2px);
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen bg-viking-light font-sans">
+    <!-- Header/Navigation -->
+    <header class="bg-viking-brown text-white shadow-lg sticky top-0 z-50">
+        <nav class="container mx-auto px-4 py-4">
+            <div class="flex flex-col md:flex-row justify-between items-center">
+                <div class="flex items-center space-x-4 mb-4 md:mb-0">
+                    <div class="w-12 h-12 bg-viking-gold rounded-full flex items-center justify-center">
+                        <i class="fas fa-helmet-battle text-viking-brown text-xl"></i>
+                    </div>
+                    <h1 class="text-2xl font-medieval">Feira dos Vikings</h1>
+                </div>
+                
+                <div class="flex flex-wrap justify-center gap-4 md:gap-8">
+                    <a href="#navegacao" class="nav-item bg-viking-blue hover:bg-blue-800 px-4 py-2 rounded-lg font-semibold transition-all duration-300">
+                        <i class="fas fa-ship mr-2"></i>Navegações
+                    </a>
+                    <a href="#guerras" class="nav-item bg-viking-gold hover:bg-yellow-600 px-4 py-2 rounded-lg font-semibold transition-all duration-300 text-viking-dark">
+                        <i class="fas fa-shield-alt mr-2"></i>Guerras
+                    </a>
+                    <a href="#conquistas" class="nav-item bg-viking-blue hover:bg-blue-800 px-4 py-2 rounded-lg font-semibold transition-all duration-300">
+                        <i class="fas fa-crown mr-2"></i>Conquistas
+                    </a>
+                    <a href="#legado" class="nav-item bg-viking-gold hover:bg-yellow-600 px-4 py-2 rounded-lg font-semibold transition-all duration-300 text-viking-dark">
+                        <i class="fas fa-monument mr-2"></i>Legado
+                    </a>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero-pattern bg-viking-dark bg-opacity-70 text-white py-20">
+        <div class="container mx-auto px-4 text-center">
+            <h2 class="text-5xl md:text-6xl font-medieval mb-6 animate-pulse-slow">
+                Descubra o Mundo Viking
+            </h2>
+            <p class="text-xl md:text-2xl mb-8 max-w-3xl mx-auto">
+                Explore as incríveis navegações, estratégias de combate e o legado duradouro dos guerreiros nórdicos
+            </p>
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="scrollToSection('navegacao')" class="bg-viking-gold hover:bg-yellow-600 text-viking-dark font-bold py-3 px-8 rounded-lg text-lg transition-all duration-300 transform hover:scale-105">
+                    Começar Jornada
+                </button>
+                <button onclick="scrollToSection('timeline')" class="bg-viking-blue hover:bg-blue-800 text-white font-bold py-3 px-8 rounded-lg text-lg border-2 border-white transition-all duration-300">
+                    Linha do Tempo
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <main class="container mx-auto px-4 py-12">
+        <!-- Navegações e Descobertas Marítimas -->
+        <section id="navegacao" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-medieval text-viking-brown mb-4">
+                    <i class="fas fa-compass mr-4"></i>Navegações e Descobertas
+                </h2>
+                <p class="text-xl text-viking-dark max-w-3xl mx-auto">
+                    Os Vikings foram os maiores navegadores de sua época, explorando terras desconhecidas com suas incríveis embarcações
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://picsum.photos/400/250?random=2" alt="Drakkar Viking" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-viking-blue mb-3">Os Drakkars</h3>
+                        <p class="text-viking-dark mb-4">
+                            Embarcações rápidas e versáteis que permitiam navegação em águas rasas e ataques surpresa.
+                        </p>
+                        <div class="flex items-center text-viking-gold">
+                            <i class="fas fa-anchor mr-2"></i>
+                            <span>Velocidade e Agilidade</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://picsum.photos/400/250?random=3" alt="Rota para América" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-viking-blue mb-3">Vinland</h3>
+                        <p class="text-viking-dark mb-4">
+                            Leif Eriksson chegou à América 500 anos antes de Colombo, estabelecendo colônias no que hoje é o Canadá.
+                        </p>
+                        <div class="flex items-center text-viking-gold">
+                            <i class="fas fa-globe-americas mr-2"></i>
+                            <span>América do Norte</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden card-hover">
+                    <img src="https://picsum.photos/400/250?random=4" alt="Técnicas de Navegação" class="w-full h-48 object-cover" loading="lazy">
+                    <div class="p-6">
+                        <h3 class="text-2xl font-bold text-viking-blue mb-3">Navegação Avançada</h3>
+                        <p class="text-viking-dark mb-4">
+                            Usavam o sol, estrelas, correntes marinhas e até mesmo pássaros para navegar em mar aberto.
+                        </p>
+                        <div class="flex items-center text-viking-gold">
+                            <i class="fas fa-star-and-crescent mr-2"></i>
+                            <span>Técnicas Inovadoras</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Guerras e Estratégias de Combate -->
+        <section id="guerras" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-medieval text-viking-brown mb-4">
+                    <i class="fas fa-shield-alt mr-4"></i>Guerras e Estratégias
+                </h2>
+                <p class="text-xl text-viking-dark max-w-3xl mx-auto">
+                    Táticas militares inovadoras que tornaram os Vikings temidos em toda a Europa
+                </p>
+            </div>
+
+            <div class="bg-viking-blue text-white rounded-2xl p-8 mb-8">
+                <div class="grid grid-cols-1 lg:grid-cols-2 gap-8 items-center">
+                    <div>
+                        <h3 class="text-3xl font-bold mb-4">Estratégias de Combate</h3>
+                        <ul class="space-y-3 text-lg">
+                            <li class="flex items-center">
+                                <i class="fas fa-bolt text-viking-gold mr-3"></i>
+                                Ataques Relâmpago - Surpresa e velocidade
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-chess-board text-viking-gold mr-3"></i>
+                                Formação de Escudo - Muro defensivo impenetrável
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-ship text-viking-gold mr-3"></i>
+                                Guerra Anfíbia - Ataques por terra e mar
+                            </li>
+                            <li class="flex items-center">
+                                <i class="fas fa-brain text-viking-gold mr-3"></i>
+                                Guerra Psicológica - Uso do terror tático
+                            </li>
+                        </ul>
+                    </div>
+                    <div class="text-center">
+                        <img src="https://picsum.photos/400/300?random=5" alt="Estratégia Viking" class="rounded-lg shadow-2xl mx-auto animate-float" loading="lazy">
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-viking-gold text-viking-dark rounded-xl p-6 card-hover">
+                    <h4 class="text-2xl font-bold mb-4">Armamentos</h4>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center">
+                            <span>Machados de Batalha</span>
+                            <i class="fas fa-hatchet text-viking-brown"></i>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Espadas Longas</span>
+                            <i class="fas fa-sword text-viking-brown"></i>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Escudos Redondos</span>
+                            <i class="fas fa-shield-virus text-viking-brown"></i>
+                        </div>
+                        <div class="flex justify-between items-center">
+                            <span>Arcos e Flechas</span>
+                            <i class="fas fa-bow-arrow text-viking-brown"></i>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-viking-brown text-white rounded-xl p-6 card-hover">
+                    <h4 class="text-2xl font-bold mb-4">Táticas Especiais</h4>
+                    <div class="space-y-3">
+                        <div class="flex items-center">
+                            <i class="fas fa-fire text-viking-gold mr-3"></i>
+                            <span>Cerco e Fogo</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-horse text-viking-gold mr-3"></i>
+                            <span>Cavalaria Leve</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-arrows-alt-h text-viking-gold mr-3"></i>
+                            <span>Manobras de Flanco</span>
+                        </div>
+                        <div class="flex items-center">
+                            <i class="fas fa-mask text-viking-gold mr-3"></i>
+                            <span>Berserkers - Guerreiros Ferozes</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Conquistas e Expansão Territorial -->
+        <section id="conquistas" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-medieval text-viking-brown mb-4">
+                    <i class="fas fa-crown mr-4"></i>Conquistas e Expansão
+                </h2>
+                <p class="text-xl text-viking-dark max-w-3xl mx-auto">
+                    Do Mar Báltico ao Mediterrâneo, os Vikings estabeleceram um império comercial e territorial impressionante
+                </p>
+            </div>
+
+            <div class="bg-white rounded-2xl shadow-xl p-8 mb-8">
+                <h3 class="text-3xl font-bold text-center text-viking-blue mb-8">Império Viking</h3>
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                    <div class="text-center p-6 bg-viking-light rounded-lg">
+                        <div class="w-16 h-16 bg-viking-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-flag text-2xl text-viking-brown"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-viking-blue mb-2">Europa Ocidental</h4>
+                        <p class="text-viking-dark">Inglaterra, França, Irlanda</p>
+                    </div>
+                    <div class="text-center p-6 bg-viking-light rounded-lg">
+                        <div class="w-16 h-16 bg-viking-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-map-marked-alt text-2xl text-viking-brown"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-viking-blue mb-2">Europa Oriental</h4>
+                        <p class="text-viking-dark">Rússia, Ucrânia, Constantinopla</p>
+                    </div>
+                    <div class="text-center p-6 bg-viking-light rounded-lg">
+                        <div class="w-16 h-16 bg-viking-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                            <i class="fas fa-globe text-2xl text-viking-brown"></i>
+                        </div>
+                        <h4 class="text-xl font-bold text-viking-blue mb-2">Atlântico Norte</h4>
+                        <p class="text-viking-dark">Islândia, Groenlândia, América</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+                <div class="bg-viking-blue text-white rounded-xl p-6 card-hover">
+                    <h4 class="text-2xl font-bold mb-4">Principais Conquistas</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-viking-gold mr-3 mt-1"></i>
+                            <span>Estabelecimento do Reino de York (Inglaterra)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-viking-gold mr-3 mt-1"></i>
+                            <span>Fundação do Principado de Kiev (Rússia)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-viking-gold mr-3 mt-1"></i>
+                            <span>Colonização da Islândia e Groenlândia</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-check text-viking-gold mr-3 mt-1"></i>
+                            <span>Invasão bem-sucedida de Paris</span>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="bg-viking-gold text-viking-dark rounded-xl p-6 card-hover">
+                    <h4 class="text-2xl font-bold mb-4">Comércio e Economia</h4>
+                    <ul class="space-y-3">
+                        <li class="flex items-start">
+                            <i class="fas fa-coins text-viking-brown mr-3 mt-1"></i>
+                            <span>Rota comercial do Volga (Escandinávia-Ásia)</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-gem text-viking-brown mr-3 mt-1"></i>
+                            <span>Comércio de âmbar, peles e escravos</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-balance-scale text-viking-brown mr-3 mt-1"></i>
+                            <span>Estabelecimento de feiras comerciais</span>
+                        </li>
+                        <li class="flex items-start">
+                            <i class="fas fa-handshake text-viking-brown mr-3 mt-1"></i>
+                            <span>Relações diplomáticas com Bizâncio</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- Linha do Tempo Interativa -->
+        <section id="timeline" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-medieval text-viking-brown mb-4">
+                    <i class="fas fa-hourglass-half mr-4"></i>Linha do Tempo Viking
+                </h2>
+            </div>
+
+            <div class="relative">
+                <!-- Linha central -->
+                <div class="absolute left-1/2 transform -translate-x-1/2 w-1 bg-viking-gold h-full"></div>
+                
+                <!-- Eventos -->
+                <div class="space-y-12">
+                    <!-- Evento 1 -->
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-viking-blue text-white p-6 rounded-lg shadow-lg">
+                                <h4 class="text-xl font-bold mb-2">793 d.C.</h4>
+                                <p>Ataque ao Mosteiro de Lindisfarne - Início da Era Viking</p>
+                            </div>
+                        </div>
+                        <div class="w-8 h-8 bg-viking-gold rounded-full border-4 border-white shadow-lg z-10"></div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+
+                    <!-- Evento 2 -->
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-8 h-8 bg-viking-gold rounded-full border-4 border-white shadow-lg z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <div class="bg-viking-brown text-white p-6 rounded-lg shadow-lg">
+                                <h4 class="text-xl font-bold mb-2">845 d.C.</h4>
+                                <p>Cerco de Paris - Ragnar Lodbrok</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Evento 3 -->
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8 text-right">
+                            <div class="bg-viking-blue text-white p-6 rounded-lg shadow-lg">
+                                <h4 class="text-xl font-bold mb-2">874 d.C.</h4>
+                                <p>Colonização da Islândia</p>
+                            </div>
+                        </div>
+                        <div class="w-8 h-8 bg-viking-gold rounded-full border-4 border-white shadow-lg z-10"></div>
+                        <div class="w-1/2 pl-8"></div>
+                    </div>
+
+                    <!-- Evento 4 -->
+                    <div class="flex items-center">
+                        <div class="w-1/2 pr-8"></div>
+                        <div class="w-8 h-8 bg-viking-gold rounded-full border-4 border-white shadow-lg z-10"></div>
+                        <div class="w-1/2 pl-8">
+                            <div class="bg-viking-brown text-white p-6 rounded-lg shadow-lg">
+                                <h4 class="text-xl font-bold mb-2">1000 d.C.</h4>
+                                <p>Leif Eriksson descobre a América (Vinland)</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Legado Cultural -->
+        <section id="legado" class="mb-20 scroll-mt-20">
+            <div class="text-center mb-12">
+                <h2 class="text-4xl font-medieval text-viking-brown mb-4">
+                    <i class="fas fa-monument mr-4"></i>Legado Cultural
+                </h2>
+                <p class="text-xl text-viking-dark max-w-3xl mx-auto">
+                    A influência viking que perdura até os dias atuais na língua, cultura e sociedade
+                </p>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover">
+                    <div class="w-20 h-20 bg-viking-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-language text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-viking-blue mb-3">Língua</h4>
+                    <p class="text-viking-dark">Palavras inglesas de origem nórdica como "sky", "window", "egg"</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover">
+                    <div class="w-20 h-20 bg-viking-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-balance-scale text-3xl text-viking-brown"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-viking-blue mb-3">Direito</h4>
+                    <p class="text-viking-dark">Sistemas parlamentares inspirados no Althing islandês</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover">
+                    <div class="w-20 h-20 bg-viking-brown rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-ship text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-viking-blue mb-3">Tecnologia</h4>
+                    <p class="text-viking-dark">Inovações navais que revolucionaram a construção de embarcações</p>
+                </div>
+
+                <div class="bg-white p-6 rounded-xl shadow-lg text-center card-hover">
+                    <div class="w-20 h-20 bg-viking-blue rounded-full flex items-center justify-center mx-auto mb-4">
+                        <i class="fas fa-book text-3xl text-white"></i>
+                    </div>
+                    <h4 class="text-xl font-bold text-viking-blue mb-3">Literatura</h4>
+                    <p class="text-viking-dark">Eddas e Sagas que preservaram a mitologia nórdica</p>
+                </div>
+            </div>
+
+            <div class="mt-12 bg-gradient-to-r from-viking-brown to-viking-blue rounded-2xl p-8 text-white text-center">
+                <h3 class="text-3xl font-bold mb-4">Mitologia Nórdica</h3>
+                <p class="text-xl mb-6 max-w-3xl mx-auto">
+                    Deuses como Odin, Thor e Loki continuam fascinando pessoas em todo o mundo através da literatura, cinema e cultura popular
+                </p>
+                <div class="flex flex-wrap justify-center gap-4">
+                    <span class="bg-viking-gold text-viking-dark px-4 py-2 rounded-full font-semibold">Valhalla</span>
+                    <span class="bg-viking-gold text-viking-dark px-4 py-2 rounded-full font-semibold">Yggdrasil</span>
+                    <span class="bg-viking-gold text-viking-dark px-4 py-2 rounded-full font-semibold">Ragnarok</span>
+                    <span class="bg-viking-gold text-viking-dark px-4 py-2 rounded-full font-semibold">Runas</span>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-viking-dark text-white py-12">
+        <div class="container mx-auto px-4">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h4 class="text-2xl font-medieval mb-4">Feira dos Vikings</h4>
+                    <p class="text-viking-light">
+                        Uma jornada pela história, cultura e conquistas do povo nórdico que mudou o mundo.
+                    </p>
+                </div>
+                
+                <div>
+                    <h5 class="text-xl font-bold mb-4">Explorar</h5>
+                    <div class="space-y-2">
+                        <a href="#navegacao" class="block text-viking-light hover:text-viking-gold transition-colors">Navegações</a>
+                        <a href="#guerras" class="block text-viking-light hover:text-viking-gold transition-colors">Guerras</a>
+                        <a href="#conquistas" class="block text-viking-light hover:text-viking-gold transition-colors">Conquistas</a>
+                        <a href="#legado" class="block text-viking-light hover:text-viking-gold transition-colors">Legado</a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h5 class="text-xl font-bold mb-4">Contato</h5>
+                    <div class="space-y-2 text-viking-light">
+                        <p>Feira Escolar - Projeto Vikings</p>
+                        <p>Desenvolvido com ❤️ para educação</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="border-t border-viking-light mt-8 pt-8 text-center">
+                <p>&copy; 2024 Feira dos Vikings. Todos os direitos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // Smooth scrolling for navigation
+        function scrollToSection(sectionId) {
+            document.getElementById(sectionId).scrollIntoView({ 
+                behavior: 'smooth' 
+            });
+        }
+
+        // Add click events to all navigation links
+        document.addEventListener('DOMContentLoaded', function() {
+            const navLinks = document.querySelectorAll('a[href^="#"]');
+            navLinks.forEach(link => {
+                link.addEventListener('click', function(e) {
+                    e.preventDefault();
+                    const targetId = this.getAttribute('href').substring(1);
+                    scrollToSection(targetId);
+                });
+            });
+
+            // Add intersection observer for animations
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -50px 0px'
+            };
+
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            // Observe all cards and sections
+            document.querySelectorAll('.card-hover').forEach(el => {
+                el.style.opacity = '0';
+                el.style.transform = 'translateY(20px)';
+                el.style.transition = 'all 0.6s ease';
+                observer.observe(el);
+            });
+        });
+
+        // Data for the site
+        const vikingFacts = [
+            {
+                "category": "navegacao",
+                "facts": [
+                    "Os Vikings chegaram à América 500 anos antes de Colombo",
+                    "Seus navios podiam navegar em águas com apenas 1 metro de profundidade",
+                    "Usavam cristais de sunstone para navegar em dias nublados"
+                ]
+            },
+            {
+                "category": "guerras", 
+                "facts": [
+                    "A formação de escudo era sua principal tática defensiva",
+                    "Berserkers eram guerreiros que lutavam em estado de transe",
+                    "Desenvolveram técnicas de cerco avançadas"
+                ]
+            },
+            {
+                "category": "conquistas",
+                "facts": [
+                    "Estabeleceram o primeiro parlamento do mundo na Islândia",
+                    "Fundaram cidades como Dublin e Kiev",
+                    "Criaram rotas comerciais da Europa à Ásia"
+                ]
+            }
+        ];
+    </script>
+</body>
+</html>
